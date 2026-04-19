@@ -1,0 +1,29 @@
+@import "tailwindcss/theme.css" layer(theme);
+@import "tailwindcss/preflight.css" layer(base);
+@import "tailwindcss/utilities.css";
+
+@import "nativewind/theme";
+
+@layer utilities {
+  .tabs-icon {
+    align-items: center;
+    justify-content: center;
+  }
+
+  .tabs-pill {
+    background-color: transparent;
+    border-radius: 20px;
+    padding: 8px;
+    transition: background-color 0.2s ease;
+  }
+
+  .tabs-active {
+    background-color: rgba(255, 255, 255, 0.2);
+  }
+
+  .tabs-glyph {
+    width: 24px;
+    height: 24px;
+    tint-color: white;
+  }
+}
